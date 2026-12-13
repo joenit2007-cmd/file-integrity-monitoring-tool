@@ -1,0 +1,68 @@
+FILE INTEGRITY MONITOR REPORT
+================================
+Scan time: 2026-10-29 12:52:25 IST
+Files currently present: 1
+Changes detected: 0
+
+No changes detected.
+
+FILE INTEGRITY MONITOR REPORT
+================================
+Scan time: 2026-10-29 12:53:50 IST
+Files currently present: 1
+Changes detected: 1
+
+File: sample.txt
+Status: MODIFIED
+Detected at: 2026-10-29 12:53:50 IST
+--------------------------------
+
+FILE INTEGRITY MONITOR REPORT
+================================
+Scan time: 2026-10-29 12:58:44 IST
+Files currently present: 2
+Changes detected: 1
+
+File: notes.txt
+Status: NEW FILE
+Detected at: 2026-10-29 12:58:44 IST
+--------------------------------
+
+FILE INTEGRITY MONITOR REPORT
+================================
+Scan time: 2026-10-29 13:02:17 IST
+Files currently present: 2
+Changes detected: 0
+
+No changes detected.
+
+FILE INTEGRITY MONITOR REPORT
+================================
+Scan time: 2026-10-29 13:03:23 IST
+Files currently present: 1
+Changes detected: 1
+
+File: notes.txt
+Status: DELETED
+Detected at: 2026-10-29 13:03:23 IST
+--------------------------------
+
+FILE INTEGRITY MONITOR REPORT
+================================
+Scan time: 2026-10-29 13:03:37 IST
+Files currently present: 1
+Changes detected: 0
+
+No changes detected.
+
+FILE INTEGRITY MONITOR REPORT
+================================
+Scan time: 2026-10-29 13:05:46 IST
+Files currently present: 2
+Changes detected: 1
+
+File: third.txt
+Status: NEW FILE
+Detected at: 2026-10-29 13:05:46 IST
+--------------------------------
+
